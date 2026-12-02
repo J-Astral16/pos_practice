@@ -144,10 +144,6 @@ main {
   gap: 2px;
 }
 
-.prod .e {
-  font-size: 28px;
-}
-
 .prod small {
   color: var(--mut);
 }
