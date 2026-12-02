@@ -1,16 +1,25 @@
-# React + Vite
+# pos_practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight Point of Sale (POS) web application built with React and Vite for practicing state management, custom hooks, and `localStorage` persistence.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Product Catalog & Filtering:** Browse products by category (`Drinks`, `Food`, `Dessert`, `Snacks`) or search by name.
+- **Cart & Pricing:** Add items, adjust quantities, apply percentage discounts, and automatically calculate 12% included VAT and totals in PHP (`₱`).
+- **Stock Tracking:** Tracks remaining inventory in real time and persists stock levels in `localStorage`.
+- **Cash Payment & Receipts:** Enter cash received or use quick-amount buttons (`Exact`, `₱100`, `₱200`, `₱500`, `₱1000`), calculate change, and view a sale receipt.
+- **Sales History:** View completed orders, total revenue, and clear history stored in `localStorage`.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Scripts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `npm run dev` — Start the Vite development server
+- `npm run build` — Build for production
+- `npm run lint` — Run ESLint
+- `npm run preview` — Preview the production build
